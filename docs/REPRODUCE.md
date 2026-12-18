@@ -102,3 +102,15 @@ blender --background flood_build/Aurora_FloodSafe.blend --python-exit-code 1 --p
 ```
 
 The renderer attempts OptiX and uses CPU if the selected GPU configuration is unavailable. The build does not require a paid service.
+
+## Progressive 3D animation extension
+
+After building the original four-scenario scene and running its verification, run the new extension using the original generated file as input:
+
+```powershell
+& $blender --background flood_build/Aurora_FloodSafe.blend --python-exit-code 1 --python flood/animate_evacuation.py -- ./animated_build
+& $blender --background animated_build/Aurora_FloodSafe.blend --python-exit-code 1 --python flood/verify_animation.py
+& $blender --background animated_build/Aurora_FloodSafe.blend --python-exit-code 1 --python flood/render_animation_views.py -- ./animated_build
+```
+
+The extension creates the updated project with four scenes. See [ANIMATION_GUIDE.md](ANIMATION_GUIDE.md) for animation behavior, validation and limitations. The quantitative scenario results remain unchanged.

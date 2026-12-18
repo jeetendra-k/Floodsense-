@@ -1,0 +1,553 @@
+{
+  "water_frames": [
+    {
+      "frame": 1,
+      "rise_m": 0.0,
+      "visible_faces": 0
+    },
+    {
+      "frame": 31,
+      "rise_m": 0.5,
+      "visible_faces": 16
+    },
+    {
+      "frame": 61,
+      "rise_m": 1.0,
+      "visible_faces": 154
+    },
+    {
+      "frame": 91,
+      "rise_m": 1.5,
+      "visible_faces": 1070
+    },
+    {
+      "frame": 121,
+      "rise_m": 2.0,
+      "visible_faces": 2947
+    },
+    {
+      "frame": 151,
+      "rise_m": 2.5,
+      "visible_faces": 3167
+    },
+    {
+      "frame": 181,
+      "rise_m": 3.0,
+      "visible_faces": 8254
+    },
+    {
+      "frame": 211,
+      "rise_m": 3.5,
+      "visible_faces": 10094
+    },
+    {
+      "frame": 241,
+      "rise_m": 4.0,
+      "visible_faces": 13862
+    },
+    {
+      "frame": 271,
+      "rise_m": 4.5,
+      "visible_faces": 14136
+    },
+    {
+      "frame": 301,
+      "rise_m": 5.0,
+      "visible_faces": 14920
+    },
+    {
+      "frame": 331,
+      "rise_m": 5.5,
+      "visible_faces": 15723
+    },
+    {
+      "frame": 361,
+      "rise_m": 6.0,
+      "visible_faces": 16877
+    },
+    {
+      "frame": 401,
+      "rise_m": 6.0,
+      "visible_faces": 16877
+    },
+    {
+      "frame": 480,
+      "rise_m": 6.0,
+      "visible_faces": 16877
+    }
+  ],
+  "agents": [
+    {
+      "name": "Priority pedestrian 01",
+      "type": "person",
+      "start": 1,
+      "end": 480,
+      "distance_m": 76.0,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Priority pedestrian 02",
+      "type": "person",
+      "start": 1,
+      "end": 480,
+      "distance_m": 76.0,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Priority pedestrian 03",
+      "type": "person",
+      "start": 1,
+      "end": 480,
+      "distance_m": 76.0,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Priority pedestrian 04",
+      "type": "person",
+      "start": 1,
+      "end": 480,
+      "distance_m": 76.0,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Priority pedestrian 05",
+      "type": "person",
+      "start": 1,
+      "end": 480,
+      "distance_m": 76.0,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Priority pedestrian 06",
+      "type": "person",
+      "start": 1,
+      "end": 480,
+      "distance_m": 76.0,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Priority pedestrian 07",
+      "type": "person",
+      "start": 1,
+      "end": 480,
+      "distance_m": 76.0,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Priority pedestrian 08",
+      "type": "person",
+      "start": 1,
+      "end": 480,
+      "distance_m": 75.65,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle main 1",
+      "type": "vehicle",
+      "start": 22,
+      "end": 272,
+      "distance_m": 85.42,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle main 2",
+      "type": "vehicle",
+      "start": 107,
+      "end": 357,
+      "distance_m": 85.42,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle main 3",
+      "type": "vehicle",
+      "start": 192,
+      "end": 442,
+      "distance_m": 85.42,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle main 4",
+      "type": "vehicle",
+      "start": 277,
+      "end": 480,
+      "distance_m": 69.36,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 1-1",
+      "type": "person",
+      "start": 4,
+      "end": 108,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle district 1-1",
+      "type": "vehicle",
+      "start": 13,
+      "end": 103,
+      "distance_m": 33.75,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 1-2",
+      "type": "person",
+      "start": 7,
+      "end": 111,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle district 1-2",
+      "type": "vehicle",
+      "start": 16,
+      "end": 106,
+      "distance_m": 33.75,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 1-3",
+      "type": "person",
+      "start": 10,
+      "end": 114,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle district 1-3",
+      "type": "vehicle",
+      "start": 19,
+      "end": 109,
+      "distance_m": 33.75,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 1-4",
+      "type": "person",
+      "start": 13,
+      "end": 117,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 1-5",
+      "type": "person",
+      "start": 16,
+      "end": 120,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 1-6",
+      "type": "person",
+      "start": 19,
+      "end": 120,
+      "distance_m": 14.73,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 1-7",
+      "type": "person",
+      "start": 22,
+      "end": 120,
+      "distance_m": 14.29,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 2-1",
+      "type": "person",
+      "start": 124,
+      "end": 228,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle district 2-1",
+      "type": "vehicle",
+      "start": 133,
+      "end": 223,
+      "distance_m": 33.75,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 2-2",
+      "type": "person",
+      "start": 127,
+      "end": 231,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle district 2-2",
+      "type": "vehicle",
+      "start": 136,
+      "end": 226,
+      "distance_m": 33.75,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 2-3",
+      "type": "person",
+      "start": 130,
+      "end": 234,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle district 2-3",
+      "type": "vehicle",
+      "start": 139,
+      "end": 229,
+      "distance_m": 33.75,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 2-4",
+      "type": "person",
+      "start": 133,
+      "end": 237,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 2-5",
+      "type": "person",
+      "start": 136,
+      "end": 240,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 2-6",
+      "type": "person",
+      "start": 139,
+      "end": 240,
+      "distance_m": 14.73,
+      "max_sampled_depth_m": 0.0256
+    },
+    {
+      "name": "Pedestrian district 2-7",
+      "type": "person",
+      "start": 142,
+      "end": 240,
+      "distance_m": 14.29,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 3-1",
+      "type": "person",
+      "start": 244,
+      "end": 348,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle district 3-1",
+      "type": "vehicle",
+      "start": 253,
+      "end": 343,
+      "distance_m": 33.75,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 3-2",
+      "type": "person",
+      "start": 247,
+      "end": 351,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 3-3",
+      "type": "person",
+      "start": 250,
+      "end": 354,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle district 3-3",
+      "type": "vehicle",
+      "start": 259,
+      "end": 349,
+      "distance_m": 33.75,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 3-4",
+      "type": "person",
+      "start": 253,
+      "end": 357,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 3-5",
+      "type": "person",
+      "start": 256,
+      "end": 360,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 3-6",
+      "type": "person",
+      "start": 259,
+      "end": 360,
+      "distance_m": 14.73,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 3-7",
+      "type": "person",
+      "start": 262,
+      "end": 360,
+      "distance_m": 14.29,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 4-1",
+      "type": "person",
+      "start": 364,
+      "end": 468,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle district 4-1",
+      "type": "vehicle",
+      "start": 373,
+      "end": 463,
+      "distance_m": 33.75,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 4-2",
+      "type": "person",
+      "start": 367,
+      "end": 471,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 4-3",
+      "type": "person",
+      "start": 370,
+      "end": 474,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Evacuation vehicle district 4-3",
+      "type": "vehicle",
+      "start": 379,
+      "end": 469,
+      "distance_m": 33.75,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 4-4",
+      "type": "person",
+      "start": 373,
+      "end": 477,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 4-5",
+      "type": "person",
+      "start": 376,
+      "end": 480,
+      "distance_m": 15.17,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 4-6",
+      "type": "person",
+      "start": 379,
+      "end": 480,
+      "distance_m": 14.73,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Pedestrian district 4-7",
+      "type": "person",
+      "start": 382,
+      "end": 480,
+      "distance_m": 14.29,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Flood-edge pedestrian 1",
+      "type": "person",
+      "start": 80,
+      "end": 270,
+      "distance_m": 28.5,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Flood-edge pedestrian 2",
+      "type": "person",
+      "start": 87,
+      "end": 270,
+      "distance_m": 27.45,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Flood-edge pedestrian 3",
+      "type": "person",
+      "start": 94,
+      "end": 270,
+      "distance_m": 26.4,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Flood-edge pedestrian 4",
+      "type": "person",
+      "start": 101,
+      "end": 270,
+      "distance_m": 25.35,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Flood-edge pedestrian 5",
+      "type": "person",
+      "start": 108,
+      "end": 270,
+      "distance_m": 24.3,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Flood-edge pedestrian 6",
+      "type": "person",
+      "start": 115,
+      "end": 270,
+      "distance_m": 23.25,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Flood-edge evacuation vehicle 1",
+      "type": "vehicle",
+      "start": 170,
+      "end": 266,
+      "distance_m": 30.4,
+      "max_sampled_depth_m": 0.0
+    },
+    {
+      "name": "Flood-edge evacuation vehicle 2",
+      "type": "vehicle",
+      "start": 192,
+      "end": 270,
+      "distance_m": 24.7,
+      "max_sampled_depth_m": 0.0
+    }
+  ],
+  "cleared_static_parked_cars": 5,
+  "road_depth_threshold_m": 0.25,
+  "path_note": "Representative pedestrian/vehicle samples; depth checked at two-frame position keys.",
+  "verified_integer_frames": 9828,
+  "max_depth_at_integer_frames_m": 0.04224,
+  "pedestrian_count": 42,
+  "vehicle_count": 16,
+  "verification": "PASS: retained scene data, exact raster counts at all four anchors, monotonic intermediate water, moving agents and continuous integer-frame depth checks."
+}

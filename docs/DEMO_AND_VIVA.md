@@ -213,3 +213,7 @@ Integrate actual GIS elevations, real road and building footprints, calibrated h
 - [source/flood/verify_flood.py](../source/flood/verify_flood.py) — model and scene validation.
 - [results/scenario_results.csv](../results/scenario_results.csv) — quantitative results.
 - [TECHNICAL_DESIGN.md](TECHNICAL_DESIGN.md) — formulas and technical details.
+
+## Progressive animation update
+
+The newer Blender file includes scene 03 (street-level evacuation) and scene 04 (flood-edge evacuation). Show those scenes after the analytical scenario comparison. In scene 01, press Spacebar at frame 1 to show continuous water growth between milestones. In scene 04, frame 235 gives a close view of evacuees and cars beside the flooded district. See [ANIMATION_GUIDE.md](ANIMATION_GUIDE.md).
