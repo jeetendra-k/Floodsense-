@@ -1,0 +1,58 @@
+[
+  {
+    "stage_m": 0.0,
+    "closed_edges": 0,
+    "safe_assigned": 3209,
+    "baseline_safe": 3209,
+    "unassigned": 0,
+    "flooded_area_m2": 0,
+    "open_shelters": 6,
+    "route_count": 60,
+    "temporary_refuges": 0,
+    "refuge_assigned": 0,
+    "final_assigned": 3209,
+    "final_unassigned": 0
+  },
+  {
+    "stage_m": 2.0,
+    "closed_edges": 41,
+    "safe_assigned": 2811,
+    "baseline_safe": 2811,
+    "unassigned": 398,
+    "flooded_area_m2": 73675,
+    "open_shelters": 6,
+    "route_count": 50,
+    "temporary_refuges": 3,
+    "refuge_assigned": 218,
+    "final_assigned": 3029,
+    "final_unassigned": 180
+  },
+  {
+    "stage_m": 4.0,
+    "closed_edges": 216,
+    "safe_assigned": 1053,
+    "baseline_safe": 730,
+    "unassigned": 2156,
+    "flooded_area_m2": 346550,
+    "open_shelters": 6,
+    "route_count": 20,
+    "temporary_refuges": 3,
+    "refuge_assigned": 383,
+    "final_assigned": 1436,
+    "final_unassigned": 1773
+  },
+  {
+    "stage_m": 6.0,
+    "closed_edges": 264,
+    "safe_assigned": 518,
+    "baseline_safe": 283,
+    "unassigned": 2691,
+    "flooded_area_m2": 421925,
+    "open_shelters": 2,
+    "route_count": 9,
+    "temporary_refuges": 3,
+    "refuge_assigned": 383,
+    "final_assigned": 901,
+    "final_unassigned": 2308
+  }
+]

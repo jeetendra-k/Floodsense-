@@ -1,0 +1,5 @@
+stage_m,closed_edges,safe_assigned,baseline_safe,unassigned,flooded_area_m2,open_shelters,route_count,temporary_refuges,refuge_assigned,final_assigned,final_unassigned
+0.0,0,3209,3209,0,0,6,60,0,0,3209,0
+2.0,41,2811,2811,398,73675,6,50,3,218,3029,180
+4.0,216,1053,730,2156,346550,6,20,3,383,1436,1773
+6.0,264,518,283,2691,421925,2,9,3,383,901,2308
